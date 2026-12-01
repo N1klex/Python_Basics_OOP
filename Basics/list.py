@@ -41,10 +41,19 @@ print(2 in nums) #Output: True
 print("England" in countries) #Output: False
 
  #looping Values
- 
+
 for country in countries:
     print(country)
 
 
 for index, num in enumerate(nums):
     print(index, num)
+
+# String 
+
+country_str = " - ".join(countries)
+
+print(country_str)
+
+new_list = country_str.split(" - ")
+print(new_list)
