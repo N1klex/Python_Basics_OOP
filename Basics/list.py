@@ -6,9 +6,6 @@ print()
 countries = ["Austria", "Germany", "USA",]
 #countries_2 = ["Swiss", "Brazil", "Russia"]
 
-for country in countries:
-    print(country)
-
 countries.append("Japan")
 
 print(len(countries)) #Output: 3
@@ -38,3 +35,16 @@ sorted_nums = sorted(nums)
 print(sorted_nums)
 print(sum(sorted_nums))
 
+# Finding values
+
+print(2 in nums) #Output: True
+print("England" in countries) #Output: False
+
+ #looping Values
+ 
+for country in countries:
+    print(country)
+
+
+for index, num in enumerate(nums):
+    print(index, num)
